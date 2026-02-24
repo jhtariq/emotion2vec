@@ -1,3 +1,21 @@
 .DS_Store
 __pycache__
 .ipynb_checkpoints
+
+# Checkpoints
+checkpoints/
+
+# Extracted features
+features/
+*.npy
+
+# Raw zip archives
+*.zip
+
+# Paper PDF
+*.pdf
+
+# ModelScope download artifacts
+iic/
+._____temp/
+.lock/

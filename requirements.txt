@@ -1,0 +1,34 @@
+# ---------------------------------------------------------------
+# emotion2vec environment setup
+# Python >= 3.8  |  CUDA 12.8 toolkit (driver supports CUDA 13.0)
+#
+# Step 1 — create conda env:
+#   conda create -n emotion2vec python=3.8 -y && conda activate emotion2vec
+#
+# Step 2 — install PyTorch with CUDA 12.8 (matching other envs):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+#
+# Step 3 — install remaining deps:
+#   pip install -r requirements.txt
+# ---------------------------------------------------------------
+
+# Meta's fairseq — provides BaseFairseqModel, ConvFeatureExtractionModel,
+# compute_mask_indices, FileAudioDataset, MultiCorpusDataset, EMA, etc.
+fairseq
+
+# Vision Transformer components used in upstream/models/modules.py (DropPath, Mlp)
+timm
+
+# Audio file I/O used in scripts/extract_features.py
+soundfile
+
+# Numerical computing
+numpy
+
+# Configuration management (used in config.py, audio_pretraining.py, main.py)
+omegaconf
+hydra-core
+
+# Jupyter notebook support (iemocap_downstream/inference.ipynb)
+jupyter
+ipykernel
