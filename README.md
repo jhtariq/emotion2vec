@@ -245,3 +245,4 @@ If you find our emotion2vec code and paper useful, please kindly cite:
   year={2024}
 }
 ```
+git cloned emotion2vec repo.
