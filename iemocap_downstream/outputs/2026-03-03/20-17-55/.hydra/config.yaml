@@ -1,0 +1,14 @@
+common:
+  seed: 42
+dataset:
+  _name: SER
+  train_feat_path: /home/exx/SER/features/train
+  val_feat_path: /home/exx/SER/features/validation
+  test_feat_path: /home/exx/SER/features/test
+  batch_size: 128
+optimization:
+  epoch: 100
+  lr: 0.0005
+  weight_decay: 1.0e-05
+model:
+  _name: BaseModel
